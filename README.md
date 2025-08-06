@@ -31,9 +31,10 @@ A full-featured RESTful API built with **Flask** and **SQLAlchemy** to manage a 
 
 ```
 cafe-api/
+├── instance/
+│   └── cafes.db
 ├── templates/
 │   └── index.html
-├── cafes.db
 ├── main.py
 └── README.md
 ```
