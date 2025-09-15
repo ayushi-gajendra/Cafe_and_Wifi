@@ -45,8 +45,8 @@ cafe-api/
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/your-username/cafe-api.git
-   cd cafe-api
+   git clone https://github.com/ayushi-gajendra/Cafe_and_Wifi.git
+   cd Cafe_and_Wifi
    ```
 
 2. Install dependencies:
