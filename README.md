@@ -1,4 +1,4 @@
-# ☕ Cafe API with Flask & SQLAlchemy
+# ☕ Cafe and Wifi - Cafe API with Flask & SQLAlchemy
 
 A full-featured RESTful API built with **Flask** and **SQLAlchemy** to manage a collection of cafes. You can retrieve random cafes, search by location, add new entries, update coffee prices, and delete cafes — all with proper HTTP methods.
 
